@@ -1,16 +1,20 @@
-## Hi there 👋
+# Cashnbook
 
-<!--
-**cashnbook/cashnbook** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Your business's digital ledger — cashbook & credit (baki) accounts in one app.**
 
-Here are some ideas to get you started:
+Cashnbook is a digital cashbook and dues (baki) tracking app built for shops and small businesses in Bangladesh. It replaces the paper khata with a simple, fast ledger on your phone.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What you can do with Cashnbook
+
+- **Track cash in and out** — record every sale, expense and payment in seconds.
+- **Manage baki (dues)** — keep customer and supplier credit accounts, so you always know who owes what.
+- **Send dues reminders** — nudge customers to pay on time and keep cash flowing.
+- **Track stock** — know what you have on hand and what needs restocking.
+- **Reports** — see your cash position and dues at a glance.
+
+## Get the app
+
+- Website: https://cashnbook.com/bn/
+- Google Play: https://play.google.com/store/apps/details?id=com.cashnbook&hl=en_US
+
+Free to start.
